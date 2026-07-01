@@ -1,0 +1,165 @@
+
+/* fast section start hear  */
+
+.hader{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(47, 167, 167);
+    text-align: center;
+    align-items: center;
+    margin: 0 auto;
+    
+}
+.hader02  ul{
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    cursor: pointer;
+}
+.hader02  ul li{
+   color: white;
+}
+.h01{
+    width: 2%;
+    padding-left: 12px;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+.hader01{
+    width: 70%;
+}
+.hader01 img{
+    width: 20%;
+}
+.hader02{
+    width: 70%;
+}
+.r02{
+    background-image: url(img/image-17-1920x998.jpg);
+    height: 80vh;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+/*  */
+.a1{
+    text-align: center;
+    padding-top: 50px;
+}
+.a2{
+    width: 40%;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 8%;
+}
+ .a2 h1{
+    color: white;
+    font-size: 60px;
+
+ }
+ .a2 p{
+    color: rgb(240, 240, 240);
+    font-size: 20px;
+    
+ }
+ .a2  button{
+    position: relative;
+    z-index: 0;
+    display: inline-block;
+    text-align: center;
+    border: 2px solid transparent;
+    font-weight: 700;
+    text-transform: capitalize;
+    color: #fff;
+    background: #04d2c8;
+    transition: all 0.2s ease-in-out;
+    line-height: 1.47;
+    padding: 0.8125rem 1.875rem;
+    font-size: 0.875rem;
+    border-radius: 1.875rem;
+    margin-top: 10px;
+    cursor: pointer;
+ }
+ /* fast section End hear  */
+
+
+ /* 2nd section start hear */
+.b1{
+    width: 100%;
+}
+.b2{
+    text-align: center;
+    margin-top: 5%;
+
+}
+.b2 h3{
+  color:#04D2C8;
+  font-size: 20px;
+  font-family: 'Montserrat';
+    font-style: normal;
+    
+}
+.b2 h1{
+   font-size: 48px;
+   font-family: "Montserrat", sans-serif;
+    font-style: normal;
+    
+}
+.b2 p{
+    font-size: 1rem;
+    line-height: 1.65;
+    font-family: 'Montserrat';
+    font-style: normal;
+    
+}
+
+
+.b4{
+    display: flex;
+    width: 60%;
+    gap: 15%;
+   align-items: center;
+   margin: 0 auto;
+   margin-top: 60px;
+   padding-bottom: 120px;
+
+}
+.b4 img{
+
+    width: 20%;
+    padding-left: 117px;
+   
+   
+}
+
+.b6 img{
+    padding-left: 73px;
+}
+.b5 img{
+    padding-left: 102px;
+}
+.b4 h3{
+    font-size: 20px;
+     font-family: 'Montserrat';
+     font-style: normal;
+}
+.b4 p{
+    text-align: center;
+}
+.b4 h3{
+    text-align: center;
+}
+.b4 img{
+    text-align: center;
+}
+
+
+
+ /* 2nd section end hear */
